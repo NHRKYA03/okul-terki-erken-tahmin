@@ -1,0 +1,8 @@
+﻿asama,model,macro_f1,roc_auc,ort_kesinlik,alt,ust,brier
+Tümü,Referans (herkes mezun),0.3784,0.5,0.3912,,,
+Kayıt anı,Rastgele orman,0.7327,0.8036,0.7113,0.7005,0.7647,0.1827
+Kayıt anı,"Lojistik regresyon (eşik 0,50)",0.7296,0.8106,0.7428,,,0.1805
+1. dönem sonu,Rastgele orman,0.886,0.9437,0.9399,0.8622,0.9081,0.0874
+1. dönem sonu,"Lojistik regresyon (eşik 0,50)",0.8808,0.9356,0.9331,,,0.0914
+2. dönem sonu,Rastgele orman,0.9152,0.9656,0.9627,0.8949,0.9365,0.0657
+2. dönem sonu,"Lojistik regresyon (eşik 0,50)",0.9007,0.9589,0.9545,,,0.0744

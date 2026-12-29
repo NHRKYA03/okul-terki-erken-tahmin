@@ -1,0 +1,10 @@
+﻿no,bulgu,deger,birim,n,dosya,defter_bolumu,sinirlilik
+1,Kayıt anı: test Macro-F1,0.733,0-1,726,model_skorlari.csv,03 / Bölüm 2,Tek kurum; devam eden öğrenciler dışarıda
+2,1. dönem sonu: test Macro-F1,0.886,0-1,726,model_skorlari.csv,03 / Bölüm 2,Tek kurum; devam eden öğrenciler dışarıda
+3,2. dönem sonu: test Macro-F1,0.915,0-1,726,model_skorlari.csv,03 / Bölüm 2,Tek kurum; devam eden öğrenciler dışarıda
+4,Macro-F1 artışı: Kayıt anı → 1. dönem sonu,0.153,0-1,726,asama_farklari.csv,03 / Bölüm 2,Güven aralığı yeniden eğitim belirsizliğini içermez
+5,Macro-F1 artışı: 1. dönem sonu → 2. dönem sonu,0.029,0-1,726,asama_farklari.csv,03 / Bölüm 2,Güven aralığı yeniden eğitim belirsizliğini içermez
+6,1. dönem sonu: terk edenleri yakalama,0.835,0-1,284,sinif_bazinda.csv,03 / Bölüm 3,Terk tarihi bilinmiyor
+7,1. dönem sonu: yalnızca ders geçmiş öğrencilerde Macro-F1,0.849,0-1,594,duyarlilik_aktif_ogrenci.csv,03 / Bölüm 7,Terk tarihi yerine yaklaşık ölçüt
+8,2. dönem notu: model MAE,0.706,not puanı (0-20),708,reg_skorlari.csv,03 / Bölüm 9,Yalnızca ikinci dönemde notu oluşan öğrenciler
+9,2. dönem notu: tekrar referansına göre kazanç,0.077,not puanı (0-20),708,reg_skorlari.csv,03 / Bölüm 9,Yalnızca ikinci dönemde notu oluşan öğrenciler

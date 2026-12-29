@@ -1,0 +1,5 @@
+﻿model,ayar,MAE,MAE_std,RMSE,R2
+Medyan (referans),-,1.0977,0.0648,1.3689,-0.0036
+1. dönem notunu tekrarla (referans),-,0.807,0.0154,1.1112,0.3353
+Ridge,alpha=10,0.7651,0.0067,0.9862,0.4769
+Rastgele orman,yaprak=2,0.7248,0.0139,0.9551,0.5094

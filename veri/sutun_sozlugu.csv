@@ -1,0 +1,42 @@
+﻿sutun,orijinal_ad,asama,tur,aciklama
+ogrenci_id,(türetildi),KIMLIK,kimlik,Satır sırasından üretilen numara
+medeni_durum,Marital status,A0,kategorik kod,Medeni durum kodu
+basvuru_turu,Application mode,A0,kategorik kod,Başvuru yolu kodu
+tercih_sirasi,Application order,A0,sıralı,"Tercih sırası (0 = ilk tercih, 9 = son tercih)"
+bolum,Course,A0,kategorik kod,Bölüm kodu (büyüklük anlamı yoktur)
+gunduz,Daytime/evening attendance,A0,ikili,"1 = gündüz, 0 = akşam öğretimi"
+onceki_egitim,Previous qualification,A0,kategorik kod,Önceki eğitim düzeyi kodu
+onceki_egitim_notu,Previous qualification (grade),A0,sayısal,Önceki eğitim notu (0-200)
+uyruk,Nacionality,A0,kategorik kod,Uyruk kodu
+anne_egitim,Mother's qualification,A0,kategorik kod,Anne eğitim kodu (34 = bilinmiyor)
+baba_egitim,Father's qualification,A0,kategorik kod,Baba eğitim kodu (34 = bilinmiyor)
+anne_meslek,Mother's occupation,A0,kategorik kod,Anne meslek kodu
+baba_meslek,Father's occupation,A0,kategorik kod,Baba meslek kodu
+giris_notu,Admission grade,A0,sayısal,Üniversiteye giriş notu (0-200)
+sehir_disi,Displaced,A0,ikili,1 = evet (kaynaktaki 'Displaced')
+ozel_gereksinim,Educational special needs,A0,ikili,1 = evet
+borclu,Debtor,BELIRSIZ,ikili,1 = borçlu
+harc_guncel,Tuition fees up to date,BELIRSIZ,ikili,1 = harç ödemesi güncel
+cinsiyet,Gender,A0,ikili,Cinsiyet kodu (1 ve 0'ın karşılığı UCI değişken tablosundadır)
+burslu,Scholarship holder,A0,ikili,1 = burslu
+kayit_yasi,Age at enrollment,A0,sayısal,Kayıt yaşı (yıl)
+uluslararasi,International,A0,ikili,1 = uluslararası öğrenci
+d1_muaf_ders,Curricular units 1st sem (credited),A1,sayısal,1. dönem: Muaf sayılan ders sayısı
+d1_kayitli_ders,Curricular units 1st sem (enrolled),A1,sayısal,1. dönem: Kayıt olunan ders sayısı
+d1_sinav_sayisi,Curricular units 1st sem (evaluations),A1,sayısal,1. dönem: Girilen değerlendirme sayısı
+d1_gecilen_ders,Curricular units 1st sem (approved),A1,sayısal,1. dönem: Geçilen ders sayısı
+d1_not_ort,Curricular units 1st sem (grade),A1,sayısal,1. dönem: Dönem not ortalaması (0 = geçilen ders yok)
+d1_sinavsiz_ders,Curricular units 1st sem (without evaluations),A1,sayısal,1. dönem: Değerlendirmeye girilmeyen ders sayısı
+d2_muaf_ders,Curricular units 2nd sem (credited),A2,sayısal,2. dönem: Muaf sayılan ders sayısı
+d2_kayitli_ders,Curricular units 2nd sem (enrolled),A2,sayısal,2. dönem: Kayıt olunan ders sayısı
+d2_sinav_sayisi,Curricular units 2nd sem (evaluations),A2,sayısal,2. dönem: Girilen değerlendirme sayısı
+d2_gecilen_ders,Curricular units 2nd sem (approved),A2,sayısal,2. dönem: Geçilen ders sayısı
+d2_not_ort,Curricular units 2nd sem (grade),A2,sayısal,2. dönem: Dönem not ortalaması (0 = geçilen ders yok)
+d2_sinavsiz_ders,Curricular units 2nd sem (without evaluations),A2,sayısal,2. dönem: Değerlendirmeye girilmeyen ders sayısı
+issizlik,Unemployment rate,A0,sayısal,İşsizlik oranı (%)
+enflasyon,Inflation rate,A0,sayısal,Enflasyon oranı (%)
+gsyh,GDP,A0,sayısal,GSYH göstergesi (kaynaktaki 'GDP')
+sonuc,Target,HEDEF,kategorik,Normal öğrenim süresi sonunda durum: Terk / Mezun / Devam
+sonuc_belli,(türetildi),HEDEF,ikili,1 = sonuc Terk veya Mezun; 0 = Devam
+d1_not_var,(türetildi),A1,ikili,1 = d1_not_ort > 0
+d2_not_var,(türetildi),A2,ikili,1 = d2_not_ort > 0

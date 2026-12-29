@@ -1,0 +1,8 @@
+﻿degisken_1,degisken_2,spearman
+d1_kayitli_ders,d2_kayitli_ders,0.96
+d1_muaf_ders,d2_muaf_ders,0.915
+d1_gecilen_ders,d2_gecilen_ders,0.906
+d1_not_ort,d2_not_ort,0.782
+d1_kayitli_ders,d1_gecilen_ders,0.718
+d1_gecilen_ders,d2_kayitli_ders,0.709
+d2_gecilen_ders,d2_not_ort,0.709

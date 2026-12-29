@@ -1,0 +1,16 @@
+﻿kontrol,bulunan,beklenen,yorum
+Boş hücre,0,0,
+Birebir aynı satır,0,0,
+Not aralığı dışında (0-200) kayıt,0,0,
+Dönem notu 0-20 dışında,0,0,
+İkili sütunda 0/1 dışı değer,0,0,
+1. dönem: geçilen > kayıtlı ders,0,0,
+1. dönem: ders geçilmemiş ama not > 0,0,0,
+2. dönem: geçilen > kayıtlı ders,0,0,
+2. dönem: ders geçilmemiş ama not > 0,0,0,
+Anne eğitimi 'bilinmiyor' (kod 34),130,bilgi,Ayrı kategori olarak korunur
+Baba eğitimi 'bilinmiyor' (kod 34),112,bilgi,Ayrı kategori olarak korunur
+1. dönem: not ortalaması 0,718,bilgi,"Gerçek sıfır not değil, geçilen ders yok demektir"
+1. dönem: kayıtlı ders 0,180,bilgi,"Bir kısmı mezun, bu yüzden terk sayılamaz"
+2. dönem: not ortalaması 0,870,bilgi,"Gerçek sıfır not değil, geçilen ders yok demektir"
+2. dönem: kayıtlı ders 0,180,bilgi,"Bir kısmı mezun, bu yüzden terk sayılamaz"

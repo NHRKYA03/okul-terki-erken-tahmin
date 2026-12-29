@@ -1,0 +1,26 @@
+{
+  "tohum": 42,
+  "sinif_modeli": "Rastgele orman",
+  "secim": {
+    "Kayıt anı": {
+      "model": "Rastgele orman",
+      "ayar": "yaprak=5",
+      "esik": 0.5
+    },
+    "1. dönem sonu": {
+      "model": "Rastgele orman",
+      "ayar": "yaprak=2",
+      "esik": 0.46
+    },
+    "2. dönem sonu": {
+      "model": "Rastgele orman",
+      "ayar": "yaprak=2",
+      "esik": 0.5
+    },
+    "Regresyon": {
+      "model": "Rastgele orman",
+      "ayar": "yaprak=2"
+    }
+  },
+  "kume_sayisi": 4
+}

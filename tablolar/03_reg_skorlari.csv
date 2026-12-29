@@ -1,0 +1,4 @@
+﻿model,n,MAE,alt,ust,RMSE,R2
+Rastgele orman,708,0.7063,0.6639,0.749,0.9165,0.5843
+1. dönem notunu tekrarla (referans),708,0.7836,0.7325,0.8374,1.0504,0.454
+Medyan (referans),708,1.1547,1.0919,1.2149,1.4224,-0.0014

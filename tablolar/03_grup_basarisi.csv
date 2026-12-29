@@ -1,0 +1,7 @@
+﻿ozellik,grup,n,terk_n,terk_yuzde,macro_f1,yakalama_yuzde,bosa_alarm_yuzde
+Cinsiyet,Kod 0,475,131,27.579,0.868,77.863,5.814
+Cinsiyet,Kod 1,251,153,60.956,0.88,88.235,11.224
+Yaş,25 yaş altı,515,155,30.097,0.868,78.065,6.111
+Yaş,25 yaş ve üstü,211,129,61.137,0.891,89.922,10.976
+Burs,Burslu,181,28,15.47,0.776,46.429,1.307
+Burs,Burssuz,545,256,46.972,0.888,87.5,10.035
